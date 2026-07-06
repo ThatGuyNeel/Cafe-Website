@@ -4,5 +4,25 @@ dist/
 coverage/
 .DS_Store
 *.log
-.env*
+*.log
+*.env*
 !.env.example
+!.env.production.example
+!.env
+
+# Build output
+*.tsbuildinfo
+
+# Dependency directories
+.vscode/
+.idea/
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+__MACOSX
+
+# IDE cache files
+*.swp
+*.swo
+*~
