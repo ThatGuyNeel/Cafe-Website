@@ -1,6 +1,6 @@
-# Aarya's Cafe Website
+# Cafe Website
 
-Aarya's Cafe is a beautiful, minimalist artisan cafe website featuring handcrafted laminated croissants, specialty single-origin coffee, real guest stories, and an interactive menu.
+A beautiful, minimalist artisan cafe website featuring handcrafted laminated croissants, specialty single-origin coffee, real guest stories, and an interactive menu.
 
 ## Experience
 
@@ -9,7 +9,7 @@ Step into a cozy sanctuary where time slows down. Discover legendary 3-day slow 
 ## Features
 
 - **Artisanal Menu**: Handcrafted pastries and premium coffee selections
-- **Real Stories**: Guest testimonials sharing their Aarya's Cafe rituals
+- **Real Stories**: Guest testimonials 
 - **Interactive Experience**: Smooth scrolling and parallax effects
 - **Mobile Responsive**: Seamless experience across all devices
 - **Modern Design**: Clean, minimalist interface with professional typography
