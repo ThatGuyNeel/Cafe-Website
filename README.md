@@ -4,7 +4,7 @@ Aarya's Cafe is a beautiful, minimalist artisan cafe website featuring handcraft
 
 ## Experience
 
-Step into a cozy sanctuary where time slows down. Discover our legendary 3-day slow fermented croissants, baked fresh every morning, paired with hand-roasted single-origin coffees.
+Step into a cozy sanctuary where time slows down. Discover legendary 3-day slow fermented croissants, baked fresh every morning, paired with hand-roasted single-origin coffees.
 
 ## Features
 
