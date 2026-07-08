@@ -18,8 +18,5 @@ Step into a cozy sanctuary where time slows down. Discover legendary 3-day slow 
 
 Built with React and Vite for optimal performance and developer experience.
 
-## Visit
-
-[Bake at Aarya's](https://aaryas-cafe.netlify.app/) — where every bite tells a story.
 
 *Currently in development*
