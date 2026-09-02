@@ -58,7 +58,7 @@ export function VideoBackground({ src }: VideoBackgroundProps) {
           }
         }
 
-        const blob = new Blob(chunks, { type: 'video/mp4' });
+        const blob = new Blob(chunks as BlobPart[], { type: 'video/mp4' });
         if (active) {
           objectUrl = URL.createObjectURL(blob);
           setVideoSrc(objectUrl);
@@ -89,7 +89,7 @@ export function VideoBackground({ src }: VideoBackgroundProps) {
     const video = videoRef.current;
     if (!video || !videoSrc) return;
 
-    let st: ScrollTrigger | null = null;
+    let st : ScrollTrigger | null = null;
     const playhead = { time: 0 };
 
     const initScrollTrigger = () => {
@@ -98,6 +98,7 @@ export function VideoBackground({ src }: VideoBackgroundProps) {
       }
       if (st) {
         st.kill();
+        st = null;
       }
 
       const duration = video.duration || 1;
